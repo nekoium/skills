@@ -1,27 +1,13 @@
-# DN Poster Skill
+# Skills
 
-给 Agent 一段群公告，换一张有 DN 气质的活动海报。**不带模板、底图或固定图标。**
+个人使用与分享的 Agent Skills。每个子目录是一项独立技能，可以单独安装，也可以直接把其中的 `SKILL.md` 交给 Agent。
 
-![两张虚构活动海报：修理茶摊把“拆开”两字分开，熄灯听海把“听”留在暗处](examples/grok.jpg)
+## [蓝砂 · Blue Grain](blue-grain-poster/)
 
-上图是 Grok 4.7 的两张首稿。下图是 Gemini 4 Hydrogen High 用同一段文字规范做出的另一种解释。活动为虚构，图片只做等比缩放和压缩，未修稿。
+把群公告变成一张活动海报。用克莱因蓝、暖纸与深墨建立共同的印刷质感，让每场活动自己决定构图。
 
-![Gemini 的修理茶摊与熄灯听海：拆开的闹钟、灯绳与逐渐浮现的波纹](examples/gemini.jpg)
+[查看 Skill](blue-grain-poster/SKILL.md) · [样张与用法](blue-grain-poster/) · [盲评方法](blue-grain-poster/EVAL.md)
 
-## 什么时候用
+[![蓝砂海报：修理茶摊与熄灯听海](blue-grain-poster/examples/grok.jpg)](blue-grain-poster/)
 
-想让不同活动像同一本独立杂志的不同封面时用。偏爱有重量的字、克莱因蓝、磨砂纸感和一个能让人想去现场的动作。选择这种风格会放弃别的可能，比如一整张夜色。它不保证每次都比自由发挥好看，也不是官方品牌规范。
-
-## 怎么用
-
-下载 [ZIP](https://github.com/nekoium/dn-poster-skill/archive/refs/heads/main.zip)，将 `dn-poster` 目录放进 Agent 支持的 skills 目录。也可以只把 [SKILL.md](dn-poster/SKILL.md) 发给 Agent，不用给它示例图。
-
-> 用 dn-poster 做一张能发到群里的中文海报，交付 PNG 和可编辑的 HTML。以下是公告：……
-
-生成图片需要 Agent 能渲染 HTML，并有合适的中文字体。发布前对着原公告再看一次日期、地点、报名和安全限制。先移除不适合发给模型的私人信息。
-
-## 样张不是标准答案
-
-试跑时只给了两段活动简报、输出要求和 Skill 中的「视觉语言」正文，没有提供图片。比如《修理茶摊》，一版的动作很鲜明，却把活动名缩得很小；另一版画出了零件，却让茶杯、标题、钟表各占一个重心。我们保留这些失手，方便判断是否适合你的活动。
-
-[试跑简报与盲评方法](EVAL.md) · [MIT](LICENSE)
+[MIT](LICENSE)
