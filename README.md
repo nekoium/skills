@@ -10,9 +10,19 @@ Turn an event announcement into a poster without a fixed template.
 npx skills add nekoium/skills --skill blue-grain-poster
 ```
 
-Same repair café brief, same model (Grok 4.7). Only the right-hand run got Blue Grain’s design notes.
+### Lights Out, Listen to the Sea
 
-[![Before: a notice headed Repair Café. After: a blue stroke splits the two Chinese characters for “take apart.”](blue-grain-poster/examples/grok-A.jpg)](blue-grain-poster/)
+*Twenty minutes of waves in a dark theater. Can you hear how far away the shore is?*
+
+Two models, one event brief. Each pair shows independent first drafts: the brief alone on the left, the same brief plus Blue Grain’s design notes on the right.
+
+**Grok 4.7** · A single word, *listen*, sits alone in the dark.
+
+![Grok before and after: a wave crosses a dark page; the Blue Grain version separates the event details from the word “listen” in a dark panel.](blue-grain-poster/examples/grok-B.jpg)
+
+**Gemini 4 Hydrogen High** · Follow the light cord down to the first ripples.
+
+![Gemini before and after: a sound chart and timeline give way to a light cord and waves emerging from darkness.](blue-grain-poster/examples/gemini-B.jpg)
 
 [Try the skill](blue-grain-poster/SKILL.md) · [See all four comparisons](blue-grain-poster/) · [How to evaluate it](blue-grain-poster/EVAL.md)
 
