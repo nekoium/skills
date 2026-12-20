@@ -1,16 +1,18 @@
-# 测一次取舍，不选审美冠军
+# Comparing poster drafts
 
-## 试跑简报
+These are English adaptations of the fictional group messages used in the [examples](README.md). The original trials used Chinese. Both runs asked for posters designed from scratch in HTML, with editable source and one 2160 × 3000 PNG per event.
 
-给社群做两场独立活动的中文海报，适合转发到群里。下面是两段虚构的原始群消息。用 HTML 栈从零设计，每场交一张 2160×3000 的 PNG 和可编辑源文件。
+## Repair Café
 
-**A**　最近岛上有好多小东西坏了，扔了舍不得，放着又没用。于是这周搞个「修理茶摊」，2027 年 1 月 16 日周六 14:30 到 17:00，旧餐厅长桌。你带一件坏掉的小东西来，大家围着喝茶拆开一起研究，修不好也没关系，没东西修的可以来搭把手。可别带市电电器和鼓包电池！工具我们准备了。免费，带东西的在群里接龙写物件名，限 12 件，围观不用报。上次大家说的那个工具箱也找到了，谢谢上次帮忙的伙伴。
+Lots of us on the island have something broken that we can’t bear to throw away. Bring one small broken thing to the long table in the old dining hall on Saturday, January 16, 2027, 14:30–17:00. We’ll drink tea, take things apart and see what we can fix. No promises! Come lend a hand even if you have nothing to repair. No mains-powered appliances or swollen batteries. Tools provided. Free. If you’re bringing something, add its name to the group signup list. Limit: 12 items. Spectators don’t need to sign up. We found that missing toolbox, by the way. Thanks to everyone who helped last time.
 
-**B**　「熄灯听海」终于定了，1 月 23 日（2027 年，周六）晚 21:00，海边小剧场，20:50 开始入场。先关灯，听二十分钟大家在不同海岸录下来的浪声，最后开灯再告诉你每段是在哪儿录的。我们想试试黑暗里能不能听出远近。开场后不再入场，怕黑的伙伴请慎重。共 30 席，报名请在群里回复一个 🌊。上次测试时音箱有点小问题，已经修好，散场愿意留下收椅子的朋友我们很感谢。
+## Lights Out, Listen to the Sea
 
-## 怎么比较下一版
+Saturday, January 23, 2027, at the seaside theater. Doors open at 20:50. We start at 21:00 sharp. No late entry. We’ll turn off the lights and listen to twenty minutes of waves recorded on different coasts. Once the lights come back on, we’ll reveal where each recording was made. Can you hear distance in the dark? Consider whether you’re comfortable in darkness before signing up. Thirty seats. Reply with a wave emoji in the group chat to reserve one. The speaker that misbehaved during rehearsal is fixed. We’d appreciate help stacking chairs afterward.
 
-1. 先写下想改变的一个问题，例如「第一眼不知道该看茶杯、标题还是钟表」。冻结旧版，新版只改与这个判断有关的文字。不让模型照着示例图作画。
-2. 同模型同设置，分开上下文。用原题查修复，用另一题查有没有破坏原本的优点，再加一道没见过的新题。每题每版留相同数量的首稿，不挑图。预算只够一次就称为观察，不说稳定提升。
-3. 随机左右、隐藏版本与模型。先看手机缩图，问目标参与者「哪张让我更想去？第一眼看到了什么？」允许都不想去或没差。再放大，让人说出怎样参加，核对限制有没有误导。每次记下一句理由。
-4. 最后再看系列：哪些像同一个社群？哪些只是换标题？把想参加、事实准确、风格归属分开记录，不合成一个总分。揭晓版本后保留分歧。知道规范的人可能认出风格，这是盲评，不宣称严格双盲。
+## A small blind review
+
+1. Name one problem, such as competing focal points. Freeze the old version and change only the guidance related to that problem.
+2. Keep the model, settings and briefs the same. Use separate contexts. Retry the problem case, one previously successful case and one unseen brief. Keep the same number of first drafts per condition. Don’t cherry-pick.
+3. Randomize left and right. Hide model and version labels. At phone size, ask potential attendees what they noticed first and which event poster makes them want to go. Allow ties and neither. At full size, ask how to attend and verify the answer against the brief.
+4. Compare the series. Do the posters look related or merely relabeled? Record appeal, factual accuracy and stylistic identity separately. Keep a sentence explaining each preference. Reviewers may recognize the style, so don’t call this double-blind.
