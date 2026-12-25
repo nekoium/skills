@@ -30,11 +30,11 @@ Two models, one event brief. Each pair shows independent first drafts: the brief
 
 The cure for chronic shift-left-maxxing. Remember what you were doing.
 
-```bash
-npx skills add nekoium/skills --skill concerta
-```
+`npx skills add nekoium/skills --skill concerta`
 
-![ConcerTA in Pi: the “← here” marker moves from testing for duplicates to comparing fixes, then back to the Save button and its corrected markup.](concerta/examples/save.png)
+![Before: a check for reviewer consistency. After: Night Ferry · pick a poster sketch → Quick blind review → Reviewer consistency ← here, followed by the answer.](concerta/examples/night-ferry.png)
+
+*Typeset excerpts from two Pi conversations with the same prompts.*
 
 [Read the package insert](concerta/) · [Try the skill](concerta/SKILL.md)
 
