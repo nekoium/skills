@@ -21,42 +21,14 @@ L0 Fix the Save button · one click posts twice
 
 Every step was reasonable. The button is still broken.
 
+![Excerpts from a Pi conversation with ConcerTA. The “← here” marker moves from testing for duplicates to comparing fixes, then back to Save. The agent removes onclick and delivers a submit button.](examples/save.png)
+
 ## Directions
 
 ```bash
 npx skills add nekoium/skills --skill concerta
 ```
 
-Keep working. At the first detour, your agent puts a small tree above its answer. You can also say “ConcerTA” to start. Read the top line for what you still owe yourself, and the arrow for where you are. Say “back to that” to bring a finding up one level, or “hide the path” to put the tree away.
-
-## How to tell it’s working
-
-Here’s the return trip, condensed. Each step spends the previous answer on the question above it.
-
-| Back to | What comes back |
-| --- | --- |
-| L6 | Skip the type system. Our entire language fits on a napkin: `click Save → expect 1 POST`. |
-| L5 | Try that check on the broken form. It counts **two**. Good: the check fails when it should. |
-| L4 | Count requests after a click and after pressing Enter. Keep the screenshot for layout. |
-| L3 | Try the design method on a form with both click and submit handlers. It looks fine and fails both checks. |
-| L2 | Amend the method: trace each action to its handler. Give submission one owner. |
-| L1 | Let the form own saving. The button’s only job is to submit. |
-
-```text
-L0 Fix the Save button · one click posts twice ← here
-```
-
-```diff
- <form onsubmit="save(); return false">
--  <button onclick="save()">Save</button>
-+  <button type="submit">Save</button>
- </form>
-```
-
-One click, one save. Enter, one save. The tree disappears on the next reply.
-
-## Package contents
-
-One [plain-text skill](SKILL.md). No background process. No separate task tracker. [See an actual trial](EVAL.md).
+The path appears at the first detour. Say “ConcerTA” to start it yourself. Say “back to that” to return one level or “hide the path” to stop.
 
 *Software parody only. Not medical advice. No affiliation with any medication brand or manufacturer.*

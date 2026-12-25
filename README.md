@@ -34,6 +34,8 @@ The cure for chronic shift-left-maxxing. Remember what you were doing.
 npx skills add nekoium/skills --skill concerta
 ```
 
-[Read the package insert](concerta/) · [Try the skill](concerta/SKILL.md) · [See a trial](concerta/EVAL.md)
+![ConcerTA in Pi: the “← here” marker moves from testing for duplicates to comparing fixes, then back to the Save button and its corrected markup.](concerta/examples/save.png)
+
+[Read the package insert](concerta/) · [Try the skill](concerta/SKILL.md)
 
 [MIT](LICENSE)
