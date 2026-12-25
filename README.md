@@ -26,4 +26,14 @@ Two models, one event brief. Each pair shows independent first drafts: the brief
 
 [Try the skill](blue-grain-poster/SKILL.md) · [See all four comparisons](blue-grain-poster/) · [How to evaluate it](blue-grain-poster/EVAL.md)
 
+## [ConcerTA](concerta/)
+
+The cure for chronic shift-left-maxxing. Remember what you were doing.
+
+```bash
+npx skills add nekoium/skills --skill concerta
+```
+
+[Read the package insert](concerta/) · [Try the skill](concerta/SKILL.md) · [See a trial](concerta/EVAL.md)
+
 [MIT](LICENSE)
