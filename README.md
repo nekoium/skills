@@ -32,7 +32,7 @@ The cure for chronic shift-left-maxxing. Remember what you were doing.
 
 `npx skills add nekoium/skills --skill concerta`
 
-![Before: a check for reviewer consistency. After: Night Ferry · pick a poster sketch → Quick blind review → Reviewer consistency ← here, followed by the answer.](concerta/examples/night-ferry.png)
+[![Before: a check for reviewer consistency. After: Night Ferry · pick a poster sketch → Quick blind review → Reviewer consistency ← here, followed by the answer.](concerta/examples/night-ferry.png)](concerta/examples/night-ferry.png?raw=true)
 
 *Typeset excerpts from two Pi conversations with the same prompts.*
 

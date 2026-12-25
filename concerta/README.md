@@ -19,7 +19,7 @@ You asked your AI to fix a button. Three hours later, you are designing a new pr
 
 Every step was reasonable. The button is still broken.
 
-![Before: a check for reviewer consistency. After: Night Ferry · pick a poster sketch → Quick blind review → Reviewer consistency ← here, followed by the answer.](examples/night-ferry.png)
+[![Before: a check for reviewer consistency. After: Night Ferry · pick a poster sketch → Quick blind review → Reviewer consistency ← here, followed by the answer.](examples/night-ferry.png)](examples/night-ferry.png?raw=true)
 
 *Typeset excerpts from two Pi conversations with the same prompts.*
 
