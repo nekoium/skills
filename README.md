@@ -26,4 +26,16 @@ Two models, one event brief. Each pair shows independent first drafts: the brief
 
 [Try the skill](blue-grain-poster/SKILL.md) · [See all four comparisons](blue-grain-poster/) · [How to evaluate it](blue-grain-poster/EVAL.md)
 
+## [ConcerTA](concerta/)
+
+The cure for chronic shift-left-maxxing. Remember what you were doing.
+
+`npx skills add nekoium/skills --skill concerta`
+
+[![Before: a check for reviewer consistency. After: Night Ferry · pick a poster sketch → Quick blind review → Reviewer consistency ← here, followed by the answer.](concerta/examples/night-ferry.png)](concerta/examples/night-ferry.png?raw=true)
+
+*Typeset excerpts from two Pi conversations with the same prompts.*
+
+[Read the package insert](concerta/) · [Try the skill](concerta/SKILL.md)
+
 [MIT](LICENSE)
