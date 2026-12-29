@@ -38,4 +38,16 @@ The cure for chronic shift-left-maxxing. Remember what you were doing.
 
 [Read the package insert](concerta/) · [Try the skill](concerta/SKILL.md)
 
+## [Adaptive Tutoring](adaptive-tutoring/)
+
+Diagnose familiarity by concept groups first, map one concrete scenario, and teach one causal link at a time.
+
+```bash
+npx skills add nekoium/skills --skill adaptive-tutoring
+```
+
+Pairs directly with the 285 open concept maps at [Aria's University](https://nekoium.com/docs/university/).
+
+[Read the guide](adaptive-tutoring/) · [Try the skill](adaptive-tutoring/SKILL.md)
+
 [MIT](LICENSE)
